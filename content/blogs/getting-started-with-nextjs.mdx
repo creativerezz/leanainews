@@ -1,0 +1,70 @@
+---
+title: Getting Started with Next.js
+description: Learn the basics of Next.js and how to build modern web applications with React and server-side rendering.
+tags:
+  - nextjs
+  - react
+  - typescript
+writer: john-doe
+thumbnail: /images/blog/nextjs-cover.jpg
+publishedAt: 2024-01-15T10:00:00.000Z
+---
+
+# Getting Started with Next.js
+
+Next.js is a powerful React framework that makes it easy to build production-ready web applications. In this guide, we'll explore the fundamentals and get you started with your first Next.js project.
+
+## What is Next.js?
+
+Next.js is a React framework that provides:
+
+- **Server-side rendering (SSR)** for better performance and SEO
+- **Static site generation (SSG)** for blazing-fast page loads
+- **File-based routing** for intuitive project structure
+- **API routes** for building full-stack applications
+
+## Installing Next.js
+
+To create a new Next.js application, run:
+
+```bash
+npx create-next-app@latest my-app
+cd my-app
+npm run dev
+```
+
+## Project Structure
+
+A typical Next.js project looks like this:
+
+```
+my-app/
+├── app/
+│   ├── page.tsx
+│   └── layout.tsx
+├── public/
+├── package.json
+└── next.config.js
+```
+
+## Creating Your First Page
+
+With the App Router, creating a new page is as simple as adding a new file in the `app` directory:
+
+```tsx
+// app/about/page.tsx
+export default function About() {
+  return (
+    <div>
+      <h1>About Us</h1>
+      <p>Welcome to our Next.js blog!</p>
+    </div>
+  );
+}
+```
+
+## Conclusion
+
+Next.js makes it incredibly easy to build modern web applications with React. With its powerful features and excellent developer experience, it's no wonder it's become one of the most popular frameworks in the React ecosystem.
+
+Happy coding!

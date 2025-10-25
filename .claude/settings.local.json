@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun add:*)",
+      "Bash(mkdir:*)",
+      "Bash(bun remove:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)",
+      "Bash(bun run dev)",
+      "Read(//Users/reza/Desktop/**)",
+      "Bash(bunx tailwindcss:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "shadcn",
+    "nuxt-ui",
+    "Better Auth",
+    "supabase"
+  ]
+}
